@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Audio & CC Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="app-shell">
+    <h1>YouTube Audio & CC Practice</h1>
+    <section class="form-card">
+      <label for="youtubeUrl">YouTube link</label>
+      <input id="youtubeUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+      <label for="transcriptLang">Transcript language</label>
+      <select id="transcriptLang">
+        <option value="de" selected>German (de)</option>
+        <option value="en">English (en)</option>
+      </select>
+      <button id="extractButton">Extract audio and captions</button>
+      <p id="status" class="status-text"></p>
+    </section>
+
+    <section id="playerSection" class="hidden">
+      <audio id="audioPlayer" controls preload="metadata"></audio>
+      <div class="player-controls">
+        <button id="forward5Button" type="button">Forward 5s</button>
+        <button id="forward10Button" type="button">Forward 10s</button>
+      </div>
+      <div id="summary" class="summary-card"></div>
+    </section>
+
+    <section id="segmentsSection" class="segments-list"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
